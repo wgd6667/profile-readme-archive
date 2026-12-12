@@ -1,16 +1,13 @@
-## Hi there 👋
+# wgd6667 · Technical Art
 
-<!--
-**wgd6667/wgd6667** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**技术美术工具 · 游戏资产管线 · 实时 LookDev**
 
-Here are some ideas to get you started:
+I work on game asset workflows from DCC tools to Unreal Engine, with a focus on checks that are easy to repeat and results that are easy to verify.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 方向 | 常用工具与关注点 |
+| --- | --- |
+| 资产制作与校验 | 3ds Max · MAXScript / Python · UV、LOD、碰撞体、FBX |
+| 实时渲染与特效 | Unreal Engine · Niagara / HLSL · LookDev |
+| 程序化工作流 | Houdini · Python · 图案、约束与 WFC |
+
+[**公开作品入口与资产管线图**](https://github.com/wgd6667/wgd) · [**游戏资产交付前检查清单**](https://github.com/wgd6667/wgd/blob/main/notes/asset-review-checklist.md)
